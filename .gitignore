@@ -1,0 +1,25 @@
+# This repository is public, and GitHub Pages publishes its files on the web.
+# These rules keep keys, passwords and computer junk files out of it.
+
+# Computer and editor files
+.DS_Store
+._*
+Thumbs.db
+desktop.ini
+.idea/
+.vscode/
+
+# Keys, certificates and passwords: never commit these
+.env
+.env.*
+*.p8
+*.p12
+*.pem
+*.key
+*.jks
+*.keystore
+key.properties
+*.mobileprovision
+*defines*.json
+service-account*.json
+*firebase-adminsdk*.json
